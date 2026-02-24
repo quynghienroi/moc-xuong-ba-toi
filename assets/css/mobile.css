@@ -1,0 +1,78 @@
+/* --- GIAO DIỆN ĐIỆN THOẠI (Màn hình dưới 768px) --- */
+@media (max-width: 768px) {
+    /* 1. Xử lý Header: Dồn thanh menu xuống dưới logo cho gọn */
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    /* Bẻ dòng menu nếu màn hình quá nhỏ, căn giữa */
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    /* Tạo nền mờ cho các nút menu để ngón tay dễ bấm hơn */
+    nav a {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+        background: rgba(255, 255, 255, 0.1); 
+        border-radius: 6px;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* 2. Căn chỉnh lại khoảng cách các Section */
+    section {
+        padding: 2rem 1rem; /* Giảm lề hai bên xuống còn 1rem để tiết kiệm diện tích */
+    }
+
+    section h2 {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* 3. Tinh chỉnh Thẻ Sản Phẩm (Card) */
+    .product-grid, .service-list {
+        gap: 1.2rem; /* Thu hẹp khoảng cách giữa các khối hàng */
+    }
+
+    .card-content h3 {
+        font-size: 1.15rem;
+    }
+
+    .card-content .description {
+        font-size: 0.9rem;
+        min-height: auto; /* Để chiều cao tự do trên mobile */
+        margin: 0.8rem 0;
+    }
+
+    .price-box {
+        padding: 0.6rem;
+        margin-bottom: 1rem;
+    }
+
+    .price-box .price {
+        font-size: 1.05rem;
+    }
+
+    /* 4. Tối ưu nút bấm: Phải to, rõ để không bị bấm nhầm */
+    .add-to-cart-btn {
+        padding: 1rem;
+        font-size: 1.1rem;
+    }
+}
+
+/* --- MÀN HÌNH RẤT NHỎ (Dưới 400px - iPhone SE, các máy cũ) --- */
+@media (max-width: 400px) {
+    header .logo {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+    
+    nav a {
+        font-size: 0.85rem;
+        padding: 0.3rem 0.6rem;
+    }
+}

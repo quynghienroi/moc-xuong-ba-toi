@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xưởng Gỗ & Than Ba Tôi</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/mobile.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Xưởng Gỗ & Than Ba Tôi</div>
+        <nav>
+            <ul>
+                <li><a href="#than-cui">Than & Củi</a></li>
+                <li><a href="#phoi-go">Phôi Gỗ</a></li>
+                <li><a href="#dich-vu">Dịch Vụ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="than-cui">
+        <h2>🔥 Than & Củi Đốt (Bán Chạy Nhất)</h2>
+        <div class="product-grid"></div>
+    </section>
+
+    <section id="phoi-go">
+        <h2>🪵 Phôi Gỗ & Gỗ Tròn</h2>
+        <div class="product-grid"></div>
+    </section>
+
+    <section id="dich-vu">
+        <h2>⚙️ Dịch Vụ Mộc & Xử Lý Cây</h2>
+        <div class="service-list"></div>
+    </section>
+<div class="cart-bubble" onclick="toggleCart()">
+        🛒 <span id="cart-badge">0</span>
+    </div>
+
+    <div class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h3>🛒 Đơn Hàng Của Bạn</h3>
+            <button class="close-cart" onclick="toggleCart()">✖</button>
+        </div>
+        <div id="cart-items">
+            </div>
+        <div class="cart-footer">
+            <div id="invoice-preview" style="display: none; margin-bottom: 15px; text-align: center;">
+                <p style="font-size: 0.9rem; color: #666; margin-bottom: 5px;">Xem trước hóa đơn:</p>
+                <img id="generated-invoice-img" src="" alt="Hóa đơn" style="width: 100%; border: 2px solid #eee; border-radius: 8px;">
+            </div>
+
+            <button id="btn-step-1-create" style="width: 100%; padding: 12px; background-color: #d9534f; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer;">
+                Tạo Hóa Đơn (Ảnh)
+            </button>
+
+            <button id="btn-step-2-save" style="display: none; width: 100%; padding: 12px; background-color: #28a745; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer;">
+                ⬇️ Lưu Ảnh Hóa Đơn Về Máy
+            </button>
+
+            <button id="btn-step-3-zalo" style="display: none; width: 100%; padding: 12px; background-color: #0088ff; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer;">
+                ↗️ Đi đến Zalo & Gửi Ảnh Vừa Lưu
+            </button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/invoice.js"></script>
+</body>
+</html>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js"></script>
+</body>
+</html>

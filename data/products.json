@@ -1,0 +1,85 @@
+{
+  "categories": [
+    {
+      "id": "than-cui",
+      "name": "🔥 Than & Củi Đốt (Bán Chạy Nhất)",
+      "items": [
+        {
+          "id": "than-cay-tap",
+          "name": "Than cây tạp (Xà cừ, Bạch đàn, Me chua)",
+          "unit": "kg",
+          "price": "Liên hệ",
+          "description": "Loại than phổ thông, cháy tốt, phù hợp nhu cầu đa dạng."
+        },
+        {
+          "id": "than-piocah",
+          "name": "Than tạp cứng (Than Piocah)",
+          "unit": "kg",
+          "price": "Liên hệ",
+          "description": "Than chuyên dụng để đốt nấu, giữ nhiệt lâu."
+        },
+        {
+          "id": "cui-thuoc",
+          "name": "Củi thước",
+          "unit": "thước",
+          "price": "Liên hệ",
+          "description": "Củi cắt theo thước mộc mạc, dễ sắp xếp."
+        },
+        {
+          "id": "cui-tan",
+          "name": "Củi tấn",
+          "unit": "tấn",
+          "price": "Liên hệ",
+          "description": "Củi bán số lượng lớn theo tấn cho các xưởng, lò hơi."
+        }
+      ]
+    },
+    {
+      "id": "phoi-go",
+      "name": "🪵 Phôi Gỗ & Gỗ Tròn",
+      "items": [
+        {
+          "id": "tram-vang",
+          "name": "Gỗ Trầm Vàng",
+          "unit": "khối",
+          "price": "Liên hệ",
+          "description": "Chất gỗ đẹp, phù hợp làm đồ mỹ nghệ và nội thất."
+        },
+        {
+          "id": "cay-tron",
+          "name": "Cây tròn nguyên liệu",
+          "unit": "khối",
+          "price": "Liên hệ",
+          "description": "Gỗ nguyên bản chưa qua xẻ sấy."
+        },
+        {
+          "id": "phoi-go-chin",
+          "name": "Phôi gỗ chín",
+          "unit": "phôi",
+          "price": "Liên hệ",
+          "description": "Phôi gỗ đã qua xử lý, sẵn sàng để gia công."
+        }
+      ]
+    },
+    {
+      "id": "dich-vu",
+      "name": "⚙️ Dịch Vụ Mộc & Xử Lý Cây",
+      "items": [
+        {
+          "id": "cat-cay-thue",
+          "name": "Cắt cây thuê / Nhận cây cắt",
+          "unit": "gói",
+          "price": "Thỏa thuận",
+          "description": "Dịch vụ cưa cắt cây theo yêu cầu tận nơi."
+        },
+        {
+          "id": "don-dep-cay",
+          "name": "Dọn dẹp cây cối",
+          "unit": "gói",
+          "price": "Thỏa thuận",
+          "description": "Dọn dẹp mặt bằng, xử lý cành nhánh sau khi cắt."
+        }
+      ]
+    }
+  ]
+}
